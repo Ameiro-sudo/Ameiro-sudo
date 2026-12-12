@@ -39,5 +39,5 @@
 ## 每日一言
 
 <!--QUOTE_START-->
-> 爱像是一场小雨淅沥沥淅沥沥。 ——恋人
+> Star Burst Stream! ——刀剑神域
 <!--QUOTE_END-->
