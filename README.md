@@ -39,5 +39,5 @@
 ## 每日一言
 
 <!--QUOTE_START-->
-> Star Burst Stream! ——刀剑神域
+> 憧憬是距离理解最遥远的感情。 ——蓝染惣右介
 <!--QUOTE_END-->
