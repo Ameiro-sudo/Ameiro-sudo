@@ -39,5 +39,5 @@
 ## 每日一言
 
 <!--QUOTE_START-->
-> 雨に唄って。 ——雨に唄って
+> May the force be with you. ——星球大战
 <!--QUOTE_END-->
