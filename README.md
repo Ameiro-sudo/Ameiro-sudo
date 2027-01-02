@@ -39,5 +39,5 @@
 ## 每日一言
 
 <!--QUOTE_START-->
-> May the force be with you. ——星球大战
+> 最短的捷径就是绕远路。 ——STEEL BALL RUN
 <!--QUOTE_END-->
